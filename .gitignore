@@ -215,3 +215,6 @@ generated/architecture/
 # Machine-local MCP configuration
 /.mcp.json
 /.cursor/mcp.json
+
+# Claude Code personal settings
+.claude/settings.local.json
